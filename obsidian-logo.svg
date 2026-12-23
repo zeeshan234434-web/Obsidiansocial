@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 132" role="img" aria-labelledby="title desc">
+  <title id="title">OBSIDIAN SOCIAL</title>
+  <desc id="desc">A faceted blue crystal O with a bold, stacked OBSIDIAN SOCIAL wordmark.</desc>
+  <defs>
+    <linearGradient id="facetTop" x1="32" y1="4" x2="79" y2="37" gradientUnits="userSpaceOnUse"><stop stop-color="#D7F8FF"/><stop offset="1" stop-color="#4FC5F5"/></linearGradient>
+    <linearGradient id="facetBlue" x1="81" y1="18" x2="103" y2="82" gradientUnits="userSpaceOnUse"><stop stop-color="#58C9F3"/><stop offset="1" stop-color="#176BCB"/></linearGradient>
+    <linearGradient id="facetDeep" x1="18" y1="40" x2="61" y2="103" gradientUnits="userSpaceOnUse"><stop stop-color="#489CE1"/><stop offset="1" stop-color="#164889"/></linearGradient>
+  </defs>
+  <g transform="translate(3 10)" stroke="#122844" stroke-width="1.45" stroke-linejoin="round">
+    <path d="M60 4 78 15 60 33 42 23Z" fill="url(#facetTop)"/>
+    <path d="m78 15 27 15-21 15-24-12Z" fill="#6AD4F5"/>
+    <path d="m105 30 0 49-21-15V45Z" fill="url(#facetBlue)"/>
+    <path d="m105 79-45 27V80l24-16Z" fill="#2879CE"/>
+    <path d="m60 106-45-27 21-15 24 16Z" fill="url(#facetDeep)"/>
+    <path d="M15 79V30l21 15v19Z" fill="#3E8DD7"/>
+    <path d="m15 30 27-7 18 10-24 12Z" fill="#70C9EE"/>
+    <path d="m42 23 18-19v29Z" fill="#9AE8F9"/>
+    <path d="M36 45 60 33l24 12v19L60 80 36 64Z" fill="none" stroke="#BEEBFA" stroke-opacity=".76" stroke-width="1.1"/>
+    <path d="m15 30 21 15v19L15 79M105 30 84 45v19l21 15M42 23l18 10 18-18M36 64l24 16 24-16" fill="none" stroke="#D8F5FF" stroke-opacity=".48" stroke-width="1"/>
+    <path d="m60 5 0 27" stroke="#F4FCFF" stroke-opacity=".78" stroke-width="1"/>
+  </g>
+  <text x="132" y="67" fill="#0D1C34" font-family="Manrope, Arial, sans-serif" font-size="43" font-weight="800" letter-spacing=".6">OBSIDIAN</text>
+  <text x="135" y="104" fill="#186FCC" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="8">SOCIAL</text>
+</svg>
